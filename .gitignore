@@ -1,0 +1,111 @@
+# Visual Studio
+.vs/
+*.sln
+*.slnx
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.vsconfig
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# Compiled object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Compiled dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+
+# Compiled static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+*.ipa
+
+# Debug files
+*.pdb
+*.ilk
+*.exp
+
+# Unreal Engine generated directories
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Generated plugin directories
+Plugins/**/Binaries/
+Plugins/**/DerivedDataCache/
+Plugins/**/Intermediate/
+Plugins/**/Saved/
+
+# Local build output
+Build/*
+
+# Keep build subdirectories available for exceptions
+!Build/*/
+
+# Ignore their contents
+Build/*/**
+
+# Keep Unreal packaging configuration files
+!Build/*/PakBlacklist*.txt
+
+# Keep project icons
+!Build/**/*.ico
+
+# Built map data
+*_BuiltData.uasset
+
+# Precompiled source assets
+SourceArt/**/*.png
+SourceArt/**/*.tga
+
+# Unreal crash reports
+crashinfo--*
+
+# Unreal automation reports
+AutomationReports/
+TestResults/
+
+# Windows-generated files
+Thumbs.db
+Desktop.ini
+
+# macOS-generated files
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log
+*.orig
+*~
